@@ -1,0 +1,86 @@
+[
+  {
+    "file": "samples/avocado.png",
+    "sha256": "4d8bcc80d07a7432235d5f62723cabbb899be4297db9a79d6e428e2aa26a7397",
+    "origin": "avocado.png",
+    "creator": "OpenAI",
+    "scene": "avocado",
+    "family": "DALL-E 3",
+    "label": "AI",
+    "permission": "Commons PD assessment",
+    "source": "samples/README.md#avocado.png",
+    "fold": 0
+  },
+  {
+    "file": "samples/chelsea.png",
+    "sha256": "9540e8d656047041ae92c8c19f8aeb2baa4ede5a17030470e8a1cfc7bb26182a",
+    "origin": "chelsea.png",
+    "creator": "Stefan van der Walt",
+    "scene": "chelsea",
+    "family": null,
+    "label": "photo",
+    "permission": "CC0",
+    "source": "samples/README.md#chelsea.png",
+    "fold": 0
+  },
+  {
+    "file": "samples/coffee.png",
+    "sha256": "1b334876bab6bccddc821520b67fad5bceaaf3c454885b75cdc126b7ebfe9576",
+    "origin": "coffee.png",
+    "creator": "Rachel Michetti",
+    "scene": "coffee",
+    "family": null,
+    "label": "photo",
+    "permission": "CC0",
+    "source": "samples/README.md#coffee.png",
+    "fold": 0
+  },
+  {
+    "file": "samples/moon.jpg",
+    "sha256": "5e5202c8c3618edb34ee4c6879d15244da1bb48c1e988038a84ed39c72cf41e3",
+    "origin": "moon.jpg",
+    "creator": "OldakQuill",
+    "scene": "moon",
+    "family": null,
+    "label": "photo",
+    "permission": "Public domain",
+    "source": "samples/README.md#moon.jpg",
+    "fold": 1
+  },
+  {
+    "file": "samples/rider.webp",
+    "sha256": "0426c90afa64550e939e9f93403f2ed1e04bc52de55f12bb9b82a0a53cd8b1fd",
+    "origin": "rider.webp",
+    "creator": "VulcanSphere",
+    "scene": "rider",
+    "family": "SD 3.5",
+    "label": "AI",
+    "permission": "CC0",
+    "source": "samples/README.md#rider.webp",
+    "fold": 1
+  },
+  {
+    "file": "samples/rocket.png",
+    "sha256": "7a88c634b209f0edd7aa95dc8cd5a9f2cb8d09dd3fb176669dd389572846819c",
+    "origin": "rocket.png",
+    "creator": "SpaceX",
+    "scene": "rocket",
+    "family": null,
+    "label": "photo",
+    "permission": "Public domain",
+    "source": "samples/README.md#rocket.png",
+    "fold": 1
+  },
+  {
+    "file": "samples/valley.webp",
+    "sha256": "fb4c9514a46bb66466a27b367e9a3ac7ce6692955a1c0f3ff7ce3ff48fed264b",
+    "origin": "valley.webp",
+    "creator": "VulcanSphere",
+    "scene": "valley",
+    "family": "FLUX 1.1",
+    "label": "AI",
+    "permission": "CC0",
+    "source": "samples/README.md#valley.webp",
+    "fold": 1
+  }
+]

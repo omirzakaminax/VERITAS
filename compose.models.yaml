@@ -1,0 +1,5 @@
+services:
+  lab:
+    volumes:
+      - ./model.onnx:/opt/veritas/model.onnx:ro
+      - ./model.safetensors:/opt/veritas/model.safetensors:ro

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv/
+.env
+*.onnx
+*.safetensors
+*.part
+*.pyc
+__pycache__/
+.pytest_cache/
+*.webm

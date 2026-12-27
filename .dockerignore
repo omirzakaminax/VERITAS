@@ -1,0 +1,11 @@
+**
+!backend/
+!backend/*.py
+!backend/requirements.txt
+!docs/research-map.md
+!samples/
+!samples/*
+!benchmarks/results.json
+!frontend/dist/
+!frontend/dist/**
+**/__pycache__

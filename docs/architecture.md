@@ -1,0 +1,7 @@
+# Local research architecture
+
+A single FastAPI process serves the compiled React application. The client sends one raw file to POST /api/v1/analyses or /api/v1/transform. Two CPU work slots, request deadlines, header and stream limits precede decoding. The original in-memory byte string is immutable and separately hashed before any transformation. The SDK reads the file. Pillow supplies a distinct oriented RGB copy. Optional models and numerical modules return measurements independently. A rule trace describes conflicts and maintains separate provenance status. Report IDs are random identifiers, never retrieval tokens.
+
+Persistence is opt-in IndexedDB on the browser origin. Database veritas v1 contains a reports object store keyed by id with a timestamp index. Schema migration runs in onupgradeneeded. A record holds the JSON report, preview and maps. Raw uploads never enter that store. No server image store, public history endpoint or cross-user report lookup. Use separate browser profiles. The server is restricted to single-operator loopback deployment. Multi-tenant identity, authorization, PostgreSQL and a process-isolated queue are release gates for remote deployment.
+
+Test with controlled fields, known files, malformed input, schema assertions, locked dependencies, browser workflows, repeated model runs, release ZIP and container checks. See the verification report for results.
